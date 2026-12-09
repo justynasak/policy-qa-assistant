@@ -1,0 +1,146 @@
+[
+  {
+    "id": "01_annual_leave_policy-0",
+    "source": "01_annual_leave_policy.md",
+    "section": "Introduction",
+    "text": "Introduction\n> FICTIONAL DOCUMENT \u2014 created for a recruitment assessment. Kestrel Nova Ltd is not a real company.\n\nAnnual Leave Policy\n**Kestrel Nova Ltd \u00b7 Policy HR-01 \u00b7 Version 3.2 \u00b7 Effective 1 January 2026 \u00b7 Owner: People & Culture**\n\n1. Purpose\nThis policy explains how much paid annual leave employees receive and how to request it.\n\n2. Eligibility\nAll permanent employees are entitled to annual leave. Employees on probation (the first **3 months** of employment) earn leave but may only take it with written approval from their line manager."
+  },
+  {
+    "id": "01_annual_leave_policy-1",
+    "source": "01_annual_leave_policy.md",
+    "section": "3. Entitlement",
+    "text": "3. Entitlement\n- Full-time employees receive **20 working days** of paid annual leave per calendar year after completing probation.\n- Employees with more than 5 years of continuous service receive **25 working days**.\n- Part-time employees receive leave in proportion to their contracted hours.\n- Public holidays are in addition to annual leave.\n\n4. Requesting leave\n- All leave must be requested through the PeopleHub portal.\n- Requests for more than 3 consecutive working days must be submitted at least **10 working days** in advance.\n- Requests for 3 days or fewer should be submitted at least 2 working days in advance.\n- Leave is not confirmed until the line manager approves it in PeopleHub."
+  },
+  {
+    "id": "01_annual_leave_policy-2",
+    "source": "01_annual_leave_policy.md",
+    "section": "5. Carrying over leave",
+    "text": "5. Carrying over leave\n- Up to **5 unused days** may be carried over into the next calendar year.\n- Carried-over days must be used by **31 March**; any carried-over days not used by then are lost.\n- Days above the 5-day limit are lost at the end of the year unless the Head of People approves an exception in writing.\n\n6. Leaving the company\nWhen employment ends, any accrued but unused annual leave for the current year is **paid out at the employee's basic daily rate** in the final salary. Leave taken in excess of the accrued amount is deducted from the final salary."
+  },
+  {
+    "id": "02_sick_leave_policy-3",
+    "source": "02_sick_leave_policy.md",
+    "section": "Introduction",
+    "text": "Introduction\n> FICTIONAL DOCUMENT \u2014 created for a recruitment assessment. Kestrel Nova Ltd is not a real company.\n\nSick Leave Policy\n**Kestrel Nova Ltd \u00b7 Policy HR-02 \u00b7 Version 2.0 \u00b7 Effective 1 January 2026 \u00b7 Owner: People & Culture**\n\n1. Entitlement\nEmployees receive up to **10 paid sick days** per calendar year. Unused sick days cannot be carried over or paid out.\n\n2. Reporting absence\n- Notify your line manager by phone or chat **before 10:00** on the first day of absence.\n- Record the absence in PeopleHub on the day you return to work."
+  },
+  {
+    "id": "02_sick_leave_policy-4",
+    "source": "02_sick_leave_policy.md",
+    "section": "3. Medical certificate",
+    "text": "3. Medical certificate\nA medical certificate from a registered medical practitioner is required for any absence of **more than 2 consecutive working days**.\n\n4. Extended illness\nAbsence beyond the 10 paid days is reviewed by People & Culture case by case. Options may include unpaid leave or a phased return to work.\n\n5. Confidentiality\nMedical information shared with the company is stored securely and shared only with those who need it to support the employee."
+  },
+  {
+    "id": "03_remote_and_hybrid_work_policy-5",
+    "source": "03_remote_and_hybrid_work_policy.md",
+    "section": "Introduction",
+    "text": "Introduction\n> FICTIONAL DOCUMENT \u2014 created for a recruitment assessment. Kestrel Nova Ltd is not a real company.\n\nRemote and Hybrid Work Policy\n**Kestrel Nova Ltd \u00b7 Policy HR-05 \u00b7 Version 1.4 \u00b7 Effective 1 March 2026 \u00b7 Owner: People & Culture**\n\n1. Hybrid working model\n- Employees in hybrid roles work from the Lagos office at least **2 days per week**.\n- **Tuesday and Thursday** are anchor days: all hybrid staff are expected in the office on these days.\n- Other days may be worked from home with the line manager's agreement."
+  },
+  {
+    "id": "03_remote_and_hybrid_work_policy-6",
+    "source": "03_remote_and_hybrid_work_policy.md",
+    "section": "2. Fully remote periods",
+    "text": "2. Fully remote periods\nEmployees may work fully remotely for up to **2 weeks (10 working days) per calendar year**, for example while visiting family. This requires line manager approval in PeopleHub at least 5 working days in advance. Working remotely from outside Nigeria also requires approval from People & Culture for tax and legal reasons.\n\n3. Home working allowance\nHybrid employees receive an internet and utilities allowance of **NGN 25,000 per month**, paid with salary."
+  },
+  {
+    "id": "03_remote_and_hybrid_work_policy-7",
+    "source": "03_remote_and_hybrid_work_policy.md",
+    "section": "4. Security when working remotely",
+    "text": "4. Security when working remotely\n- Company systems must be accessed through the company VPN.\n- Work must not be done on public Wi-Fi without the VPN.\n- Screens must be locked when unattended. See also the IT Equipment and Security Policy (IT-01)."
+  },
+  {
+    "id": "04_business_travel_policy-8",
+    "source": "04_business_travel_policy.md",
+    "section": "Introduction",
+    "text": "Introduction\n> FICTIONAL DOCUMENT \u2014 created for a recruitment assessment. Kestrel Nova Ltd is not a real company.\n\nBusiness Travel Policy\n**Kestrel Nova Ltd \u00b7 Policy FIN-03 \u00b7 Version 4.1 \u00b7 Effective 1 January 2026 \u00b7 Owner: Finance**\n\n1. Approval\nAll business travel requires line manager approval before booking.\n\n2. Booking\n- All flights and hotels are booked through the Travel Desk (travel@kestrelnova.example).\n- Domestic travel must be requested at least **7 days** before departure.\n- International travel must be requested at least **21 days** before departure.\n- Late requests may be refused or may need Director approval."
+  },
+  {
+    "id": "04_business_travel_policy-9",
+    "source": "04_business_travel_policy.md",
+    "section": "3. Class of travel",
+    "text": "3. Class of travel\n- Economy class for all flights of **6 hours or less**.\n- For flights longer than 6 hours, **Director level and above** may travel business class. Other employees travel premium economy where available, otherwise economy.\n\n4. Accommodation\n- Domestic hotels: maximum **NGN 80,000 per night**.\n- International hotels: maximum **USD 180 per night** unless the Travel Desk confirms no suitable option is available.\n\n5. Per diem (daily allowance)\n- Domestic travel: **NGN 30,000 per day**.\n- International travel: **USD 60 per day**.\n- The per diem covers meals and local incidentals. It is paid for each night spent away from home."
+  },
+  {
+    "id": "04_business_travel_policy-10",
+    "source": "04_business_travel_policy.md",
+    "section": "6. Claims",
+    "text": "6. Claims\nTravel costs not booked by the Travel Desk (for example taxis) are claimed under the Expense Reimbursement Policy (FIN-01)."
+  },
+  {
+    "id": "05_expense_reimbursement_policy-11",
+    "source": "05_expense_reimbursement_policy.md",
+    "section": "Introduction",
+    "text": "Introduction\n> FICTIONAL DOCUMENT \u2014 created for a recruitment assessment. Kestrel Nova Ltd is not a real company.\n\nExpense Reimbursement Policy\n**Kestrel Nova Ltd \u00b7 Policy FIN-01 \u00b7 Version 5.0 \u00b7 Effective 1 January 2026 \u00b7 Owner: Finance**\n\n1. General rule\nEmployees are reimbursed for reasonable costs incurred for company business.\n\n2. Submitting claims\n- Submit claims in the Spendly expense tool within **30 days** of the expense.\n- Each item must include a receipt. Items without a receipt are only paid if the amount is below NGN 5,000 and a short explanation is given."
+  },
+  {
+    "id": "05_expense_reimbursement_policy-12",
+    "source": "05_expense_reimbursement_policy.md",
+    "section": "3. Approvals",
+    "text": "3. Approvals\n- Items up to NGN 50,000: line manager approval.\n- Items **above NGN 50,000**: line manager **and** Finance approval.\n\n4. Payment\nApproved claims submitted **before the 20th** of the month are paid with that month's payroll. Claims submitted on or after the 20th are paid in the following month's payroll.\n\n5. Limits and exclusions\n- Client meals: up to **NGN 20,000 per person**, with the names of attendees listed on the claim.\n- **Alcohol is not reimbursable.**\n- Traffic fines and parking penalties are not reimbursable.\n- Personal entertainment (films, minibar, gym) is not reimbursable."
+  },
+  {
+    "id": "06_it_equipment_and_security_policy-13",
+    "source": "06_it_equipment_and_security_policy.md",
+    "section": "Introduction",
+    "text": "Introduction\n> FICTIONAL DOCUMENT \u2014 created for a recruitment assessment. Kestrel Nova Ltd is not a real company.\n\nIT Equipment and Security Policy\n**Kestrel Nova Ltd \u00b7 Policy IT-01 \u00b7 Version 2.3 \u00b7 Effective 1 February 2026 \u00b7 Owner: IT**\n\n1. Equipment\n- Each employee receives a company laptop. Laptops are replaced every **3 years**, or earlier if faulty.\n- Company equipment remains company property and must be returned when employment ends.\n\n2. Loss or theft\nReport a lost or stolen device to IT Support (it-support@kestrelnova.example) **within 24 hours**. IT will remotely lock and wipe the device. Theft must also be reported to the police, and the report reference shared with IT."
+  },
+  {
+    "id": "06_it_equipment_and_security_policy-14",
+    "source": "06_it_equipment_and_security_policy.md",
+    "section": "3. Passwords and access",
+    "text": "3. Passwords and access\n- Passwords must be at least **12 characters** long.\n- Multi-factor authentication (MFA) is required for email and all company systems.\n- Passwords must never be shared, including with IT staff.\n\n4. Removable media\nPersonal USB drives and external hard drives must not be connected to company laptops. Company-issued encrypted drives may be requested from IT.\n\n5. Software\nOnly software approved by IT may be installed. Requests are made through the IT service portal."
+  },
+  {
+    "id": "07_learning_and_development_policy-15",
+    "source": "07_learning_and_development_policy.md",
+    "section": "Introduction",
+    "text": "Introduction\n> FICTIONAL DOCUMENT \u2014 created for a recruitment assessment. Kestrel Nova Ltd is not a real company.\n\nLearning and Development Policy\n**Kestrel Nova Ltd \u00b7 Policy HR-07 \u00b7 Version 1.2 \u00b7 Effective 1 January 2026 \u00b7 Owner: People & Culture**\n\n1. Annual budget\nEach permanent employee has a learning budget of **NGN 400,000 per calendar year** for courses, certifications, conferences and books. Unused budget does not carry over.\n\n2. Approval\nLearning spend must be approved by the line manager **before** booking. Requests are submitted in PeopleHub with the course name, cost and expected benefit."
+  },
+  {
+    "id": "07_learning_and_development_policy-16",
+    "source": "07_learning_and_development_policy.md",
+    "section": "3. Study leave",
+    "text": "3. Study leave\nEmployees receive **3 paid study days per year** to attend exams or courses. Study days are separate from annual leave.\n\n4. Repayment\nIf the company pays for a single course or certification costing **more than NGN 200,000**, and the employee resigns within **12 months** of completing it, the employee must repay **50%** of the cost. The amount is deducted from the final salary where possible."
+  },
+  {
+    "id": "08_parental_leave_policy-17",
+    "source": "08_parental_leave_policy.md",
+    "section": "Introduction",
+    "text": "Introduction\n> FICTIONAL DOCUMENT \u2014 created for a recruitment assessment. Kestrel Nova Ltd is not a real company.\n\nParental Leave Policy\n**Kestrel Nova Ltd \u00b7 Policy HR-04 \u00b7 Version 2.1 \u00b7 Effective 1 January 2026 \u00b7 Owner: People & Culture**\n\n1. Maternity leave\nBirth mothers receive **16 weeks** of maternity leave at full pay.\n\n2. Paternity leave\nFathers and partners receive **10 working days** of paternity leave at full pay. It must be taken within **3 months** of the child's birth or adoption and may be taken in up to two blocks."
+  },
+  {
+    "id": "08_parental_leave_policy-18",
+    "source": "08_parental_leave_policy.md",
+    "section": "3. Adoption leave",
+    "text": "3. Adoption leave\nThe primary carer of an adopted child receives the same leave as maternity leave (16 weeks at full pay). The secondary carer receives the same leave as paternity leave.\n\n4. Notice\nEmployees should inform People & Culture at least 8 weeks before the planned start of leave where possible.\n\n5. Return to work\nEmployees returning from maternity or adoption leave may work a reduced schedule of 4 days per week at full pay for their first 4 weeks back."
+  },
+  {
+    "id": "09_code_of_conduct_gifts_policy-19",
+    "source": "09_code_of_conduct_gifts_policy.md",
+    "section": "Introduction",
+    "text": "Introduction\n> FICTIONAL DOCUMENT \u2014 created for a recruitment assessment. Kestrel Nova Ltd is not a real company.\n\nCode of Conduct: Gifts and Hospitality\n**Kestrel Nova Ltd \u00b7 Policy CMP-02 \u00b7 Version 1.1 \u00b7 Effective 1 January 2026 \u00b7 Owner: Compliance**\n\n1. Principle\nEmployees must not accept gifts or hospitality that could influence, or appear to influence, business decisions."
+  },
+  {
+    "id": "09_code_of_conduct_gifts_policy-20",
+    "source": "09_code_of_conduct_gifts_policy.md",
+    "section": "2. Gifts",
+    "text": "2. Gifts\n- Gifts with a value of up to **NGN 15,000** may be accepted without declaration.\n- Gifts above NGN 15,000 must be **declared to Compliance within 5 working days** (compliance@kestrelnova.example). Compliance decides whether the gift may be kept, returned or donated.\n- Cash, vouchers and gift cards must never be accepted, whatever the value.\n\n3. Hospitality\nBusiness meals with clients or suppliers are acceptable if they are occasional and reasonable. Hospitality from a supplier during an active tender must be refused."
+  },
+  {
+    "id": "09_code_of_conduct_gifts_policy-21",
+    "source": "09_code_of_conduct_gifts_policy.md",
+    "section": "4. Reporting concerns",
+    "text": "4. Reporting concerns\nConcerns can be raised confidentially with Compliance or through the ethics line (ethics@kestrelnova.example). Retaliation against anyone raising a concern in good faith is not tolerated."
+  },
+  {
+    "id": "10_working_hours_and_overtime_policy-22",
+    "source": "10_working_hours_and_overtime_policy.md",
+    "section": "Introduction",
+    "text": "Introduction\n> FICTIONAL DOCUMENT \u2014 created for a recruitment assessment. Kestrel Nova Ltd is not a real company.\n\nWorking Hours and Overtime Policy\n**Kestrel Nova Ltd \u00b7 Policy HR-03 \u00b7 Version 2.0 \u00b7 Effective 1 January 2026 \u00b7 Owner: People & Culture**\n\n1. Working week\nThe standard working week is **40 hours**, Monday to Friday.\n\n2. Core hours\nEmployees must be available between **10:00 and 16:00** (West Africa Time) on working days. Start and finish times outside core hours are flexible, with line manager agreement."
+  },
+  {
+    "id": "10_working_hours_and_overtime_policy-23",
+    "source": "10_working_hours_and_overtime_policy.md",
+    "section": "3. Overtime",
+    "text": "3. Overtime\n- Employees in **grades 1\u20134** are paid overtime at 1.5 times their hourly rate, when the overtime is approved in advance.\n- Employees in **grade 5 and above** are not paid overtime. They receive **time off in lieu (TOIL)** at a rate of 1 hour off for each hour of approved extra work.\n- TOIL must be used within **2 months** or it is lost.\n\n4. Weekend work\nWeekend work must be approved in advance by the line manager, except in a declared production incident."
+  }
+]
