@@ -16,21 +16,30 @@ CACHE_FILE = Path("embeddings.npy")
 BATCH_SIZE = 50
 
 
-def _post(url: str, payload: dict) -> dict:
-    """POST with a few retries for rate limits / temporary errors."""
+def _post(url: str, payload: dict, deadline: float | None = None) -> dict:
+    """POST with retries, never running past the deadline."""
     headers = {"x-goog-api-key": API_KEY, "Content-Type": "application/json"}
+    last_error = None
     for attempt in range(5):
-        r = requests.post(url, headers=headers, json=payload, timeout=60)
+        remaining = (deadline - time.time()) if deadline else 60
+        if remaining < 2:
+            break
+        try:
+            r = requests.post(url, headers=headers, json=payload,
+                              timeout=min(20, remaining))
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as e:
+            last_error = e
+            continue
         if r.status_code in (429, 500, 503):
-            time.sleep(2 ** attempt)
+            time.sleep(min(2 ** attempt, 4))
             continue
         r.raise_for_status()
         return r.json()
-    r.raise_for_status()
+    raise RuntimeError(f"Embedding service did not respond in time: {last_error}")
 
 
-def embed_texts(texts: list[str], task_type: str) -> np.ndarray:
-    """Embed a list of texts; returns an (n, dim) array of unit-length vectors."""
+def embed_texts(texts: list[str], task_type: str, deadline: float | None = None) -> np.ndarray:
+    """Embed texts; returns an (n, dim) array of unit-length vectors."""
     if not API_KEY:
         raise RuntimeError("GEMINI_API_KEY not found. Check your .env file.")
     vectors = []
@@ -46,7 +55,7 @@ def embed_texts(texts: list[str], task_type: str) -> np.ndarray:
                 for t in batch
             ]
         }
-        data = _post(f"{BASE_URL}/models/{EMBED_MODEL}:batchEmbedContents", payload)
+        data = _post(f"{BASE_URL}/models/{EMBED_MODEL}:batchEmbedContents", payload, deadline)
         vectors.extend(e["values"] for e in data["embeddings"])
     m = np.array(vectors, dtype=np.float32)
     return m / np.linalg.norm(m, axis=1, keepdims=True)
@@ -68,12 +77,17 @@ def load_index():
 _chunks, _matrix = None, None
 
 
-def search(question: str, k: int = 4):
-    """Return the top-k chunks with cosine similarity scores."""
+def warm_up():
+    """Load the index once (called when the server starts)."""
     global _chunks, _matrix
     if _chunks is None:
         _chunks, _matrix = load_index()
-    q = embed_texts([question], "RETRIEVAL_QUERY")[0]
+
+
+def search(question: str, k: int = 4, deadline: float | None = None):
+    """Return the top-k chunks with cosine similarity scores."""
+    warm_up()
+    q = embed_texts([question], "RETRIEVAL_QUERY", deadline)[0]
     scores = _matrix @ q
     top = np.argsort(scores)[::-1][:k]
     return [{**_chunks[i], "score": float(scores[i])} for i in top]
