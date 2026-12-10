@@ -28,7 +28,7 @@ Rules:
 1. Use only facts stated in the documents. Never use outside knowledge, never guess, never fill gaps.
 2. If the documents do not contain the answer, set "found" to false. A document on a nearby topic is not an answer.
 3. If the question has several parts, answer every part the documents cover. If only part is covered, answer that part and say plainly which part the documents do not cover.
-4. When the question needs a calculation or comparison (for example an amount against a limit), do it using numbers from the documents and show the numbers.
+4. When the question needs a calculation or comparison (for example an amount against a limit), do it using numbers from the documents, and always state the final calculated figure, not just the percentage or formula.
 5. Be concise and use plain language. Keep exact numbers, currency, limits and conditions.
 6. In "citations" list the line IDs (exactly as written, like "04_business_travel_policy:12") of the lines that support the facts in your answer. Cite only lines you actually rely on, cite every document you used, and choose lines with real content (not headings or the header/disclaimer lines).
 
